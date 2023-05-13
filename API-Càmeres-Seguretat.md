@@ -184,7 +184,7 @@ Recupera la ubicació geogràfica a partir de les coordenades de latitud i longi
 Retorna les dades d'adreça trobades en format JSON.
 ```
 <p>
-    <a href="https://github.com/emieza/laravel-karaoke/blob/master/app/Http/Controllers/TemaController.php#L68">Veure codi del CameresController@location</a>
+    <a href="https://github.com/UF4Abraham/UF4_Abraham/blob/main/app/Http/Controllers/CameresController.php#L26">Veure codi del CameresController@location</a>
 </p>
 <table role="table">
 	<tbody>
@@ -297,7 +297,7 @@ Retorna les dades d'adreça trobades en format JSON.
 A partir de l'ID de càmera de seguretat, aquesta funció recupera la ubicació geogràfica precisa de la càmera.
 ```
 <p>
-    <a href="https://github.com/emieza/laravel-karaoke/blob/master/app/Http/Controllers/TemaController.php#L68">Veure codi del CameresController@ubicacio_exacta</a>
+    <a href="https://github.com/UF4Abraham/UF4_Abraham/blob/main/app/Http/Controllers/CameresController.php#L51">Veure codi del CameresController@ubicacio_exacta</a>
 </p>
 <table role="table">
 	<tbody>
@@ -351,7 +351,7 @@ en concret la ruta, els mètodes, els paràmetres i la descripció.
 ```
 
 <p>
-    <a href="https://github.com/emieza/laravel-karaoke/blob/master/app/Http/Controllers/TemaController.php#L68">Veure codi del CameresController@help</a>
+    <a href="https://github.com/UF4Abraham/UF4_Abraham/blob/main/app/Http/Controllers/CameresController.php#L202">Veure codi del CameresController@help</a>
 </p>
 
 <table role="table">
@@ -414,7 +414,7 @@ i els paràmetres han de coincidir amb els noms de les columnes.
 ```
 
 <p>
-    <a href="https://github.com/emieza/laravel-karaoke/blob/master/app/Http/Controllers/TemaController.php#L68">Veure codi del CameresController@cameres_seguretat[POST]</a>
+    <a href="https://github.com/UF4Abraham/UF4_Abraham/blob/main/app/Http/Controllers/CameresController.php#L72">Veure codi del CameresController@cameres_seguretat[POST]</a>
 </p>
 
 <table role="table">
@@ -489,7 +489,7 @@ Els paràmetres s'han d'enviar en format JSON i han de coincidir amb els noms de
 Torna una llista de resultats que coincideixen amb els criteris de filtratge.
 ```
 <p>
-    <a href="https://github.com/emieza/laravel-karaoke/blob/master/app/Http/Controllers/TemaController.php#L68">Veure codi del CameresController@filter</a>
+    <a href="https://github.com/UF4Abraham/UF4_Abraham/blob/main/app/Http/Controllers/CameresController.php#L106">Veure codi del CameresController@filter</a>
 </p>
 
 <table role="table">
@@ -559,11 +559,11 @@ DELETE: Esborrem la informació de la càmera específica identificada amb l'ID 
 ```
 
 <p>
-    <a href="https://github.com/emieza/laravel-karaoke/blob/master/app/Http/Controllers/TemaController.php#L68">Veure codi del CameresController@cameres_seguretat[PUT/PATCH]</a>
+    <a href="https://github.com/UF4Abraham/UF4_Abraham/blob/main/app/Http/Controllers/CameresController.php#L156">Veure codi del CameresController@cameres_seguretat[PUT/PATCH]</a>
 </p>
 
 <p>
-    <a href="https://github.com/emieza/laravel-karaoke/blob/master/app/Http/Controllers/TemaController.php#L68">Veure codi del CameresController@cameres_seguretat[DELETE]</a>
+    <a href="https://github.com/UF4Abraham/UF4_Abraham/blob/main/app/Http/Controllers/CameresController.php#L187">Veure codi del CameresController@cameres_seguretat[DELETE]</a>
 </p>
 
 
