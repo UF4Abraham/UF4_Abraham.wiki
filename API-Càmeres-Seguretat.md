@@ -22,8 +22,8 @@ Obtenim tota la informació de cadascuna de les càmeres.
 ```
 <p>
     <a href="https://github.com/UF4Abraham/UF4_Abraham/blob/main/app/Http/Controllers/CameresController.php#L18">Veure codi del CameresController@cameres_seguretat</a>
-
 </p>
+
 <table role="table">
 	<tbody>
 		<tr>
@@ -134,6 +134,9 @@ de "Y_ETRS89" representa la coordenada vertical (nord-sud).
 ```
 Obtenim tota la informació de la càmera amb l'ID que estem filtrant.
 ```
+<p>
+    <a href="https://github.com/UF4Abraham/UF4_Abraham/blob/main/app/Http/Controllers/CameresController.php#L133">Veure codi del CameresController@cameres_seguretat</a>
+</p>
 <table role="table">
 	<tbody>
 		<tr>
