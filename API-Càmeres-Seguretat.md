@@ -21,7 +21,8 @@ Crides de la nostra Api de Laravel
 Obtenim tota la informació de cadascuna de les càmeres.
 ```
 <p>
-    <a href="https://github.com/emieza/laravel-karaoke/blob/master/app/Http/Controllers/TemaController.php#L68">Veure codi del CameresController@cameres_seguretat</a>
+    <a href="https://github.com/UF4Abraham/UF4_Abraham/blob/main/app/Http/Controllers/CameresController.php#L18">Veure codi del CameresController@cameres_seguretat</a>
+
 </p>
 <table role="table">
 	<tbody>
